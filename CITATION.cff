@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "For specific research findings, cite the experiment identifier and exact release revision."
+title: "Data Systems Engineering Lab"
+type: software
+authors:
+  - family-names: Shaikh
+    given-names: Saad
+repository-code: "https://github.com/saad-shaikh14/data-systems-engineering-lab"
