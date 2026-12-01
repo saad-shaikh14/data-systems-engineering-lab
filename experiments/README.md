@@ -11,3 +11,5 @@ Recommended package:
 - findings.md, limitations.md, sources.md.
 
 Use [research methodology](../RESEARCH_METHODOLOGY.md) and [reproducibility standards](../REPRODUCIBILITY.md).
+
+© 2026 Saad Shaikh. All rights reserved except where expressly licensed. See [Copyright and reuse](../COPYRIGHT.md).

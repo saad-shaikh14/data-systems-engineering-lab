@@ -25,3 +25,5 @@ Measurements must be traceable to actual runs. External claims must be attribute
 ## Contributions and reuse
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Original experimental source code is available under the [MIT License](LICENSE). Research articles, newsletter text, diagrams, charts, benchmark results, datasets, portfolio content and branding are not covered by MIT unless expressly licensed separately. Third-party material retains its own licence. Public visibility alone does not grant permission to reuse excluded content.
+
+© 2026 Saad Shaikh. All rights reserved except where expressly licensed. See [Copyright and reuse](COPYRIGHT.md).
