@@ -4,4 +4,4 @@ Constructive technical feedback, corrections and reproducibility reports are wel
 
 Do not submit private information, credentials, third-party code or datasets without permission. Do not create artificial benchmark data or report an unexecuted test as measured. Contributions are reviewed before inclusion; no automatic acceptance or release is implied.
 
-This repository does not yet have a general reuse licence. Clarify rights before submitting code or adapting existing content.
+Original experimental source code is covered by the [MIT License](LICENSE). By submitting original experimental code for inclusion, contributors must have the right to offer it under MIT. Other contributions and materials require separate rights clearance; do not assume that articles, datasets, figures or third-party material are MIT-licensed.
